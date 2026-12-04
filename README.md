@@ -4,9 +4,11 @@
 <div align="center">
   hihi!! feel free to int with me anytime!
 </div>
+<br>
 <div align="center">
   (w2i is recommended because I'm mostly offtab.)
 </div>
+<br>
 <br>
 <div align="center">
   .! visit my strawpage for more info about me !.
