@@ -8,6 +8,7 @@
   (w2i is recommended because I'm mostly offtab.)
 </div>
 
+
 <div align="center">
-  .!visit my strawpage for more info about me!.
+  .! visit my strawpage for more info about me !.
 </div>
