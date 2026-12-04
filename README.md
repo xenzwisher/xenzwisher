@@ -2,7 +2,7 @@
 
 
 <div align="center">
-  hihi!! feel free to int with me anytime!
+  ⟡ hihi!! feel free to int with me anytime! ⟡
 </div>
 <br>
 <div align="center">
